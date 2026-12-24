@@ -1,6 +1,6 @@
-<picture><source media="(max-width: 600px)" srcset="./assets/banner-phone.svg"><img src="./assets/banner.svg" width="100%" alt="Ravijot Sinha, AI and backend"></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/banner-phone.svg"><img src="./assets/banner.svg" width="100%" alt="Ravijot Sinha, AI Systems Engineer"></picture>
 
-Computer science undergraduate building multi-agent systems, retrieval pipelines and the backends that run them. Studying at BITS Pilani, and 16th in the first AISEHack.
+Computer science undergraduate building multi-agent systems, retrieval pipelines and the backends that run them. Studying at BITS Pilani.
 
 <picture><source media="(max-width: 600px)" srcset="./assets/graph-phone.svg"><img src="./assets/graph.svg" width="100%" alt="My GitHub contributions over the past year, week by week"></picture>
 
